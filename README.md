@@ -54,7 +54,7 @@ flowchart LR
 6. The patient plan is displayed in the frontend and can be requested in a supported language.
 7. For audio guidance, the backend sends the text to the configured TTS provider and returns audio for frontend playback.
 
-## 🧰 Technology Stack
+## Technology Stack
 
 | Component | Technology / Service |
 |---|---|
@@ -67,7 +67,7 @@ flowchart LR
 | File storage | Supabase Storage or local development storage |
 | Development | Anaconda/Conda, Python, Node.js, npm |
 
-## 📁 Repository Layout
+##  Repository Layout
 
 ```text
 PillSathi/
@@ -90,7 +90,7 @@ PillSathi/
 
 > Adjust this tree to match the actual repository folders and filenames before publishing.
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -144,7 +144,7 @@ Check the scripts printed by `npm run` and start the frontend using the script d
 
 Configure the frontend API base URL to point to the local backend, usually `http://127.0.0.1:8000`. Only public configuration belongs in frontend `VITE_*` variables; **AI provider keys and Supabase service-role credentials must remain backend-only**.
 
-## 🔐 Environment Configuration
+## Environment Configuration
 
 The backend may use environment variables for:
 
@@ -159,7 +159,7 @@ The backend may use environment variables for:
 
 Create a safe `.env.example` containing **variable names and non-secret placeholders only**. Keep actual values in a local ignored `.env` file or deployment secret manager. Ensure `.gitignore` excludes `.env`, `.env.*` (except `.env.example`), uploads, audio outputs, and local databases.
 
-## 🧪 Testing and Troubleshooting
+##  Testing and Troubleshooting
 
 - Open `/docs` and confirm the API starts successfully.
 - Test prescription upload and inspect backend logs for extraction/provider errors.
@@ -170,7 +170,7 @@ Create a safe `.env.example` containing **variable names and non-secret placehol
 - If an AI provider returns `401`/`403`, validate the API key, account access, and provider configuration. If it returns `429`, check quotas, rate limits, and billing.
 - Check `frontend/package.json` for the actual npm scripts before running the UI.
 
-## 🔒 Security & Privacy
+##  Security & Privacy
 
 - Keep all private provider credentials and privileged database keys on the backend.
 - Do not upload real patient prescriptions, personally identifiable information, API keys, or secret configuration files to public repositories.
@@ -179,11 +179,11 @@ Create a safe `.env.example` containing **variable names and non-secret placehol
 - Apply file type and size validation, safe error handling, and appropriate retention/deletion policies.
 - Do not log prescription contents, patient identifiers, access tokens, or provider secrets.
 
-## 👥 Team
+##  Team
 
 Built by a four-member project team. Add team member names, roles, and profile links here before publishing.
 
-## 🛣️ Future Enhancements
+##  Future Enhancements
 
 - Improve reliability of Tamil and other language TTS output and audio playback.
 - Add clearer confidence indicators and manual confirmation for extracted prescription fields.
@@ -191,10 +191,6 @@ Built by a four-member project team. Add team member names, roles, and profile l
 - Strengthen access control, audit logging, and patient-data privacy controls.
 - Expand testing with de-identified or synthetic prescription examples.
 
-## 📄 License
 
-Add your chosen license (for example, MIT) and its license file before describing this project as open source.
-
----
 
 **PillSathi — making prescription information easier to understand, one step at a time.**
